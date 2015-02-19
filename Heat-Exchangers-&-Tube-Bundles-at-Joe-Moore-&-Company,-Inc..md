@@ -1,0 +1,5 @@
+![](http://joemoorecompany.com/word/wp-content/uploads/2010/12/heat-exchanger-300x259.jpg)
+
+We’re fully equipped to retube [heat exchangers, tube bundles](http://joemoorecompany.com/pressure-vessels/heat-exchangers/), and radiators in our shop.
+
+We are authorized holders of the National Board R stamp and ASME S stamp, so we are fully certified to retube, repair, and test tube bundles, radiators, and heat exchangers in accordance with federal and state boiler and pressure vessel codes. We can test and repair exchangers and tube bundles at your site, or we can pick up exchangers and tube bundles, repair them in our fully-equipped shop, and then return them to you. Give us a call the next time you need tube bundles or heat exchangers pulled and inspected or repaired. More Info. Here **[Joe Moore & Company, Inc.](http://joemoorecompany.com/)**
